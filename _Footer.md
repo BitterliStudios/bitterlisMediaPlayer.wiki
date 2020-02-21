@@ -1,2 +1,1 @@
-BitterliStudios--
-[bitterli.us](http://bitterli.us/)
+[![Bitterli](http://bitterli.us/namelogo.png)](http://bitterli.us/)
