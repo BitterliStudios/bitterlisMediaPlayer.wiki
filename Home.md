@@ -29,4 +29,8 @@
 * (Nov 22 2019) Added midi player class base.
 
 ***
-## [bitterli.us](http://bitterli.us/)
+## External links/libraries
+* [VLCJ](http://capricasoftware.co.uk/projects/vlcj)
+* [Java filebank]("https://bitterli.us/java/audio/")
+
+***
