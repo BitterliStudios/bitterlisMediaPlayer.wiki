@@ -31,6 +31,6 @@
 ***
 ## External links/libraries
 * [VLCJ](http://capricasoftware.co.uk/projects/vlcj)
-* [Java filebank]("https://bitterli.us/java/audio/")
+* [Java filebank](https://bitterli.us/java/audio/)
 
 ***
