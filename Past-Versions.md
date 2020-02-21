@@ -182,7 +182,7 @@ public class midiAudioPlayer {
 }
 ```
 ***
-# MidiGUI.java
+# MidiGUI.java (Dec 20, 2019)
 
 ```
 import java.awt.Color;
@@ -528,7 +528,7 @@ public class MidiGUI {
 ```
 
 ***
-# sampleAudioPlayer.java
+# sampleAudioPlayer.java (Dec 4, 2019)
 
 ```
 
@@ -789,7 +789,7 @@ public class sampleAudioPlayer {
 ```
 
 ***
-# SampleGUI.java
+# SampleGUI.java (Dec 20, 2019)
 
 ```
 import java.awt.Color;
