@@ -3,6 +3,7 @@
 ***
 ## Wiki Links:
 * [How it works](https://github.com/BitterliStudios/bitterlisMediaPlayer/wiki/How-it-works)
+* [Past Versions](https://github.com/BitterliStudios/bitterlisMediaPlayer/wiki/Past-Versions)
 
 ***
 ## Update History:
