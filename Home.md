@@ -7,6 +7,9 @@
 
 ***
 ## Update History:
+* (Mar 01 2020) Added Subtitle Controls.
+* (Feb 29 2020) Updated main class info.
+* (Feb 28 2020) Added playlist functionality.
 * (Feb 18 2020) Added fullscreen media controls.
 * (Feb 12 2020) Added Fullscreen Function.
 * (Feb 11 2020) Added ability to save Equalizers to text file.
