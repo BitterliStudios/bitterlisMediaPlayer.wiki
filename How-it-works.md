@@ -1,9 +1,9 @@
 # Overview
-This is a side project I started back around December of 2018 after seeing a tutorial page about playing sampled audio files in java. At the start of this school year, I decided that I would give myself the challenge of turning it into a graphically driven program with sliders and controls. Later, I decided to push myself further to see if audio effects like reverb and equalization can be added. Untimately, it turned into a multimedia player.
+This is a side project I started back around December of 2018 after seeing a tutorial page about playing sampled audio files in java. At the start of this school year, I decided that I would give myself the challenge of turning it into a graphically driven program with sliders and controls. Later, I decided to push myself further to see if audio effects like reverb and equalization can be added. Ultimately, it turned into a multimedia player.
 
 ***
 ## How to use
-Included in the repository is the specific libraries used. As of version B_0.9.1, VLCJ 3.12.1 is the only external jar. After creating a new workspace in Eclipse, this will be recognized as a project folder. After configuring the external jar, run the "test.java" file. This will launch the program. Select a file using the file chooser and hit okay. The program will then make the player window and start playing the file.
+Included in the repository is the specific libraries used. As of version B_0.9.1, VLCJ 3.12.1 is the only external jar. After creating a new workspace in Eclipse, this will be recognized as a project folder. After configuring the external jar, run the "start.java" file. This will launch the program. Select a file using the file chooser and hit okay. The program will then make the player window and start playing the file.
 
 ## Features
 There are options to control video and audio effects, including video picture adjustments and the equalizer. Saving and loading presets is also functional, creating a text file in the project folder. Inside the github repository, there is already a presets file containing two presets.
